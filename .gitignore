@@ -1,0 +1,21 @@
+# TLS Certificate files (sensitive)
+tls.key
+tls.crt
+tls.csr
+*.pem
+
+# Generated Kubernetes secret manifest (contains base64 encoded certs)
+mongo-express-tls-secret.yaml
+
+# Backup files
+*.bak
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
